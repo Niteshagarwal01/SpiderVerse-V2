@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- HTML Meta Tags -->
+    <title>SPIDERVERSE</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SPIDERVERSE is a 3D web experience inspired by the Spider-Verse universe. This experience allows users to follow a Spider-Man through different dimensions.">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#e60509">
+    <meta name="author" content="Nitesh Agarwal">
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://spiderverse.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SPIDERVERSE">
+    <meta property="og:description" content="SPIDERVERSE is a 3D web experience inspired by the Spider-Verse universe. This experience allows users to follow a Spider-Man through different dimensions.">
+    <meta property="og:image" content="/images/thumbnail-og.png">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="spiderverse.vercel.app">
+    <meta property="twitter:url" content="https://spiderverse.vercel.app/">
+    <meta name="twitter:title" content="SPIDERVERSE">
+    <meta name="twitter:description" content="SPIDERVERSE is a 3D web experience inspired by the Spider-Verse universe. This experience allows users to follow a Spider-Man through different dimensions.">
+    <meta name="twitter:image" content="/images/thumbnail-og.png">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/images/favicon/site.webmanifest">
+    <link rel="mask-icon" href="/images/favicon/safari-pinned-tab.svg" color="#ff0000">
+    <link rel="shortcut icon" href="/images/favicon/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="/images/favicon/browserconfig.xml">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75,800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Loading screen -->
+    <div class="loadingOverlay">
+        <img src="/images/loading-screen.png" class="loadingScreen">
+        <div class="loadingBar"></div>
+        <div class="loadingBarTrack"></div>
+        <img src="/images/loading-button.png" class="loadingButton">
+    </div>
+    <div class="responsiveScreen">
+        <div>
+            <h1>The experience on this site is not optimized for small screen resolutions.</h1>
+            <h1>Please try on a device with a higher screen resolution.</h1>
+        </div>
+    </div>
+
+    <!-- Menu -->
+    <img class="echap" src="/images/miles/miles-echap-button.svg" alt="Echap button">
+
+    <div class="menu">
+        <div class="menu-content">
+            <div class="titles">
+                <h1 class="title">SPIDERVERSE</h1>
+                <p class="desc">Explore the multiverse. Choose your Spider-Man.</p>
+            </div>
+
+            <div class="section-cards">
+                <h3 class="section-label">Choose Your Dimension</h3>
+                <div class="selection">
+                    <img class="miles" src="/images/miles/miles-card.png" alt="Miles Morales">
+                    <img class="gwen" src="/images/gwen-card.png" alt="Gwen Stacy">
+                    <img class="miguel" src="/images/miguel/miguel-card.png" alt="Miguel O'Hara">
+                    <img class="minecraft" src="/images/minecraft-card.png" alt="Minecraft Universe">
+                    <img class="lego" src="/images/lego-card.png" alt="Lego Universe">
+                </div>
+            </div>
+
+            <div class="menu-footer">
+                <div class="footer-credit">
+                    <span class="footer-label">Built by</span>
+                    <a href="#" target="_blank">Nitesh <b>Agarwal</b></a>
+                </div>
+                <div class="footer-disclaimer">
+                    Personal project — not for commercial use. All content belongs to respective owners.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- UI -->
+    <img src="/images/miles/miles-profile.png" class="profile" alt="Health bar">
+    <img src="/images/miles/miles-phone.png" class="phone" alt="UI phone">
+    <img src="/images/miles/miles-sound-button.svg" class="sound soundOn" alt="Button sound">
+
+    <!-- Canvas -->
+    <canvas class="webgl"></canvas>
+
+    <script type="module" src="./script.js"></script>
+
+</body>
+</html>
